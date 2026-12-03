@@ -1,10 +1,5 @@
-/* ==========================================================================
-   Marsatek — site styles
-   One accent colour, Inter, mobile-first. Edit the tokens below to re-theme.
-   ========================================================================== */
-
 :root {
-  --accent: #0b6e8a;          /* the one accent colour */
+  --accent: #0b6e8a;
   --accent-hover: #095a71;
   --accent-soft: #e6f3f6;
   --ink: #0f172a;
@@ -51,14 +46,14 @@ p  { margin: 0 0 1em; }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* Placeholder copy — remove the class once real text is in place */
+/* Placeholder text */
 .placeholder {
   background: #fff7d6;
   box-shadow: 0 0 0 2px #fff7d6;
   border-radius: 3px;
 }
 
-/* ---------- Header / nav ---------- */
+/* Header / nav */
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: rgba(255, 255, 255, 0.92);
@@ -104,7 +99,7 @@ p  { margin: 0 0 1em; }
   .site-nav li a.btn { padding: 9px 18px; }
 }
 
-/* ---------- Buttons ---------- */
+/* Buttons */
 .btn {
   display: inline-block; padding: 12px 22px; border-radius: 999px;
   font-weight: 600; text-decoration: none; text-align: center;
@@ -117,7 +112,7 @@ p  { margin: 0 0 1em; }
 .btn-ghost:hover { border-color: var(--ink); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* ---------- Sections ---------- */
+/* Sections */
 .section { padding: 64px 0; }
 .section-alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .section-head { max-width: 640px; margin-bottom: 36px; }
@@ -129,7 +124,7 @@ p  { margin: 0 0 1em; }
 
 @media (min-width: 860px) { .section { padding: 96px 0; } }
 
-/* ---------- Hero ---------- */
+/* Hero */
 .hero { padding: 72px 0 64px; }
 .hero h1 { max-width: 16ch; }
 .hero .lead { max-width: 56ch; margin-bottom: 28px; }
@@ -138,7 +133,7 @@ p  { margin: 0 0 1em; }
 .page-hero { padding: 56px 0 24px; }
 .page-hero .lead { max-width: 60ch; }
 
-/* ---------- Grids & cards ---------- */
+/* Grids & cards */
 .grid { display: grid; gap: 20px; }
 @media (min-width: 640px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 860px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
@@ -154,13 +149,13 @@ p  { margin: 0 0 1em; }
 .card .icon svg { width: 22px; height: 22px; }
 .card-link { font-weight: 600; text-decoration: none; }
 
-/* ---------- Service detail ---------- */
+/* Service detail */
 .service { padding: 32px 0; border-top: 1px solid var(--line); display: grid; gap: 16px; }
 .service:first-child { border-top: 0; padding-top: 0; }
 .service ul { margin: 0; padding-left: 1.2em; color: var(--ink-muted); }
 @media (min-width: 860px) { .service { grid-template-columns: 1fr 1fr; gap: 48px; } }
 
-/* ---------- Case studies ---------- */
+/* Case studies */
 .case { display: grid; gap: 24px; padding: 40px 0; border-top: 1px solid var(--line); }
 .case:first-of-type { border-top: 0; padding-top: 0; }
 .case-thumb {
@@ -176,13 +171,13 @@ p  { margin: 0 0 1em; }
 }
 @media (min-width: 860px) { .case { grid-template-columns: 5fr 6fr; gap: 48px; align-items: start; } }
 
-/* ---------- Stats ---------- */
+/* Stats */
 .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .stat strong { display: block; font-size: 2rem; letter-spacing: -0.02em; color: var(--accent); }
 .stat span { color: var(--ink-muted); font-size: 0.9375rem; }
 @media (min-width: 860px) { .stats { grid-template-columns: repeat(4, 1fr); } }
 
-/* ---------- CTA band ---------- */
+/* CTA band */
 .cta-band { background: var(--ink); color: #fff; border-radius: var(--radius); padding: 40px 28px; }
 .cta-band h2 { color: #fff; }
 .cta-band p { color: #cbd5e1; max-width: 52ch; }
@@ -191,7 +186,7 @@ p  { margin: 0 0 1em; }
   .cta-band p { margin-bottom: 0; }
 }
 
-/* ---------- Contact ---------- */
+/* Contact */
 .contact-grid { display: grid; gap: 40px; }
 @media (min-width: 860px) { .contact-grid { grid-template-columns: 3fr 2fr; gap: 64px; } }
 
@@ -211,7 +206,7 @@ p  { margin: 0 0 1em; }
 .contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; }
 .contact-list strong { display: block; font-size: 0.875rem; color: var(--ink-muted); font-weight: 500; }
 
-/* ---------- Footer ---------- */
+/* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 40px 0; font-size: 0.9375rem; color: var(--ink-muted); }
 .site-footer .container { display: grid; gap: 16px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 20px; }
