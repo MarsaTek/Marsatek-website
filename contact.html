@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Marsatek</title>
+  <meta name="description" content="Get in touch with Marsatek.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <!-- When the French version exists, uncomment:
+  <link rel="alternate" hreflang="en" href="contact.html">
+  <link rel="alternate" hreflang="fr" href="fr/contact.html"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Marsa<span>tek</span></a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <!-- <li><a class="lang-switch" href="fr/contact.html" lang="fr" hreflang="fr">FR</a></li> -->
+          <li><a class="btn btn-primary" href="https://cal.com/your-link">Book a call</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Let's talk</h1>
+        <p class="lead">Tell us a bit about your project and we'll reply within <span class="placeholder">one business day</span>. Prefer to talk? <a href="https://cal.com/your-link">Book a call</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container contact-grid">
+        <!-- Form handled by Web3Forms (free). Replace YOUR_ACCESS_KEY with the key
+             from https://web3forms.com (it is safe to keep in public HTML). -->
+        <form class="form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New enquiry from marsatek website">
+          <input type="hidden" name="from_name" value="Marsatek website">
+          <input type="hidden" name="redirect" value="https://web3forms.com/success">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="company">Company <span style="color:var(--ink-muted)">(optional)</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+          </div>
+          <p class="form-note">We only use your details to reply to you.</p>
+        </form>
+
+        <aside>
+          <ul class="contact-list">
+            <li><strong>Email</strong><a href="mailto:hello@marsatek.com" class="placeholder">hello@marsatek.com</a></li>
+            <li><strong>Book a call</strong><a href="https://cal.com/your-link" class="placeholder">Pick a time that suits you</a></li>
+            <li><strong>Location</strong><span class="placeholder">City, Province, Canada</span></li>
+            <li><strong>LinkedIn</strong><a href="#" class="placeholder">linkedin.com/company/marsatek</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Marsatek. <span class="placeholder">City, Canada</span></p>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mailto:hello@marsatek.com">hello@marsatek.com</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
