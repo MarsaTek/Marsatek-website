@@ -1,4 +1,3 @@
-// Mobile menu toggle + footer year. No dependencies.
 (function () {
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
